@@ -196,8 +196,8 @@ export default function EquipoPage() {
         {
             id: 'eduardo-melendez',
             name: 'Abg. Eduardo Meléndez',
-            title: 'Recuperación de Cartera, Especialista en Coactivas IESS y Gestión Notarial',
-            specialization: 'Derecho Administrativo, Coactivas y Derecho Civil',
+            title: 'Especialista en Coactivas IESS y Gestión Notarial',
+            specialization: 'Recuperación de Cartera, Derecho Administrativo, Coactivas y Derecho Civil',
             image: '/images/equipo/edu0.jpg',
             description: 'Abogado de los Tribunales y Juzgados de la República por la Universidad Central del Ecuador. Cuenta con una sólida formación en Ciencias Sociales y Derecho, con amplia experiencia en la resolución de procesos coactivos ante el IESS y la gestión integral de escrituras públicas. Su enfoque combina el rigor técnico de la escuela jurídica de la Universidad Central con habilidades de comunicación empresarial, ofreciendo soluciones eficaces en transferencias de dominio y defensa administrativa.',
             experience: 'Experto en litigio administrativo y perfeccionamiento de instrumentos públicos.',
@@ -210,8 +210,8 @@ export default function EquipoPage() {
         {
             id: 'nayely-toapanta',
             name: 'Abg. Nayely Toapanta',
-            title: 'Recuperación de Cartera, Especialista en Resoluciones Coactivas IESS',
-            specialization: 'Derecho Administrativo, Jurisdicción Coactiva y Gestión de Cobranzas',
+            title: 'Especialista en Resoluciones Coactivas IESS',
+            specialization: 'Recuperación de Cartera, Derecho Administrativo, Jurisdicción Coactiva y Gestión de Cobranzas',
             image: '/images/equipo/ny2.jpeg',
             description: 'Abogada con destacada trayectoria en el sector público, enfocada en la jurisdicción coactiva dentro del Instituto Ecuatoriano de Seguridad Social (IESS). Se especializa en el impulso procesal y la proyección de providencias con alta precisión jurídica. Su enfoque combina un profundo conocimiento del derecho administrativo con estrategias modernas de cobranza persuasiva y coactiva, garantizando la recuperación efectiva de cartera vencida siempre bajo el estricto cumplimiento del debido proceso.',
             experience: 'Experta en redacción jurídica, impulso procesal y estrategias de cobro institucional.',
